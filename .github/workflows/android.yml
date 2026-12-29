@@ -40,7 +40,7 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_7
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          emulator-options: -no-window -gpu swangle_indirect -memory 4096 -noaudio -no-boot-anim
           script: python3 android/dene.py
       - name: Sonucu paket dalına koy
         if: always()

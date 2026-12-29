@@ -77,6 +77,7 @@ yaz('js hatalari', len(re.findall(r'Uncaught', open(f'{K}/log.txt', encoding='ut
 if ID == 'turbo':
     sh('settings put system accelerometer_rotation 0'); sh('am force-stop ' + P); time.sleep(3); sh(f'am start -n {P}/.MainActivity'); time.sleep(90)
     js("document.querySelector('#orkI [data-b=kap]')&&document.querySelector('#orkI [data-b=kap]').click();1"); time.sleep(5); js("document.getElementById('goSolo').click();1"); time.sleep(10); cek('11-secim')
+    yaz('goruntu', js("(()=>{const b=[...document.querySelectorAll('#oQ button')];b[b.length-1].click();return b.map(x=>x.textContent).join()})()")); time.sleep(3)
     yaz('yaris basla', js("document.getElementById('start').click();1"))
-    for i in range(8): time.sleep(20); cek(f'12-yaris{i}'); yaz('yaris', i, sh('pidof ' + P).strip() or 'KAPALI', js("document.body.className+' '+innerWidth"), sh('cat /proc/meminfo | head -3').split())
+    for i in range(10): time.sleep(20); cek(f'12-yaris{i}'); yaz('yaris', i, sh('pidof ' + P).strip() or 'KAPALI', js("document.body.className+' '+innerWidth"), sh('cat /proc/meminfo | head -3').split())
 canli.kill()
