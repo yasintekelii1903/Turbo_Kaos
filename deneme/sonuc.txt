@@ -1,0 +1,33 @@
+karsilama 5
+dil true | Turbo Chaos | en-US | 412 | 915 | --g-top: 52px; --g-right: 0px; --g-bottom: 0px; --g-left: 0px;
+kopruler object,object,object
+google com.tekeligame.turbokaos/.MainActivity No Google account found on this phone. Add one in your phone’s settings and try again.
+dil degistir 1
+geri hesabi kapatti True
+pano deneme 123 link https://play.google.com/store/apps/details?id=com.tekeligame.turbokaos
+fotograf True
+odul ekrani com.tekeligame.turbokaos/com.google.android.libraries.ads.mobile.sdk.common.AdActivity
+kapandi True
+odul verildi kalan 9
+gecis ekrani com.tekeligame.turbokaos/com.google.android.libraries.ads.mobile.sdk.common.AdActivity bekliyor
+kapandi True
+gecis devam sayac 0
+geri sonrasi com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+donus com.tekeligame.turbokaos/.MainActivity Turbo Chaos
+dil false,Turbo Kaos
+yatay True --g-top: 0px; --g-right: 0px; --g-bottom: 0px; --g-left: 52px;
+surec 2322
+cokme 0
+js hatalari 0
+goruntu Uncaught
+yaris basla 1
+yaris 0 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '360244', 'kB', 'MemAvailable:', '2142176', 'kB']
+yaris 1 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '365112', 'kB', 'MemAvailable:', '2226832', 'kB']
+yaris 2 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '353628', 'kB', 'MemAvailable:', '2215448', 'kB']
+yaris 3 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '353628', 'kB', 'MemAvailable:', '2215504', 'kB']
+yaris 4 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '352892', 'kB', 'MemAvailable:', '2214820', 'kB']
+yaris 5 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '352892', 'kB', 'MemAvailable:', '2214840', 'kB']
+yaris 6 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '383968', 'kB', 'MemAvailable:', '2245984', 'kB']
+yaris 7 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '383968', 'kB', 'MemAvailable:', '2245968', 'kB']
+yaris 8 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '383264', 'kB', 'MemAvailable:', '2245276', 'kB']
+yaris 9 6720 racing land 915 ['MemTotal:', '4016524', 'kB', 'MemFree:', '381832', 'kB', 'MemAvailable:', '2243860', 'kB']
